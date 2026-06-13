@@ -45,7 +45,7 @@ const Form = () => {
     setError(validationErrors);
 
     if (Object.keys(validationErrors).length === 0) {
-      console.log("form submitted");
+      // console.log("form submitted");
       alert("Login Details Submitted");
       setInputdata(initialValue);
     }
